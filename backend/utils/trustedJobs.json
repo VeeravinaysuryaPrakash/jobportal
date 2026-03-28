@@ -1,0 +1,44 @@
+[
+  {
+    "_id": "ext-1",
+    "title": "Office Assistant",
+    "description": "Support daily office operations, manage documents, and scheduling.",
+    "requirements": ["Basic computer skills", "Communication"],
+    "salary": 2.5,
+    "experienceLevel": 0,
+    "location": "Hyderabad",
+    "jobType": "Full-time",
+    "position": 2,
+    "company": { "name": "TrustedCo", "logo": "" },
+    "applyUrl": "https://trusted.example/apply/office-assistant",
+    "source": "Trusted Platform"
+  },
+  {
+    "_id": "ext-2",
+    "title": "Data Entry Operator",
+    "description": "Enter and manage data accurately using spreadsheets and tools.",
+    "requirements": ["Typing", "MS Excel"],
+    "salary": 2.0,
+    "experienceLevel": 0,
+    "location": "Delhi NCR",
+    "jobType": "Part-time",
+    "position": 3,
+    "company": { "name": "ReliableJobs", "logo": "" },
+    "applyUrl": "https://trusted.example/apply/data-entry",
+    "source": "Trusted Platform"
+  },
+  {
+    "_id": "ext-3",
+    "title": "Customer Support Executive",
+    "description": "Handle customer queries via phone and email.",
+    "requirements": ["Fluent communication", "Problem solving"],
+    "salary": 3.0,
+    "experienceLevel": 1,
+    "location": "Mumbai",
+    "jobType": "Full-time",
+    "position": 4,
+    "company": { "name": "CareConnect", "logo": "" },
+    "applyUrl": "https://trusted.example/apply/customer-support",
+    "source": "Trusted Platform"
+  }
+]
